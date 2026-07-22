@@ -6,5 +6,13 @@
     <description>NateOn Pro 데스크톱 자동업데이트 피드(Sparkle)</description>
     <language>ko</language>
     <!-- 릴리스 항목은 scripts/release-macos.sh 가 추가한다 -->
+    <item>
+      <title>0.1.0</title>
+      <pubDate>Wed, 22 Jul 2026 00:36:49 +0000</pubDate>
+      <sparkle:version>1</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>10.15</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/suksa/nateon-releases/releases/download/v0.1.0/NateOnPro-0.1.0-macos.zip" type="application/octet-stream" sparkle:edSignature="utxpyqP/OgpdicZP6Ymx0wB9cpTJ07Aj9oexyhyrgUZ0KrMlyuv+CHdAHaYBVACHE/z3tvqGTgUhwTeR9G1jDQ==" length="44715893" />
+    </item>
   </channel>
 </rss>
