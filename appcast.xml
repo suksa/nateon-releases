@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>NateOn Pro</title>
+    <link>https://raw.githubusercontent.com/suksa/nateon-releases/main/appcast.xml</link>
+    <description>NateOn Pro 데스크톱 자동업데이트 피드(Sparkle)</description>
+    <language>ko</language>
+    <!-- 릴리스 항목은 scripts/release-macos.sh 가 추가한다 -->
+  </channel>
+</rss>
